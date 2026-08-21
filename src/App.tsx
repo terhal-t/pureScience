@@ -1,9 +1,14 @@
-import React, { useState, lazy, Suspense } from 'react';
-import { Play, CheckCircle, Mail, Sparkles, Compass, ShieldAlert } from 'lucide-react';
+import { useState } from 'react';
+import { Play, CheckCircle, Mail, Sparkles, Compass } from 'lucide-react';
 
-// مكون خفيف لتأجيل تحميل مشغل يوتيوب لحين ضغط الزائر عليه لضمان سرعة فائقة
-const LazyYouTube = ({ videoId, title }) => {
+interface LazyYouTubeProps {
+  videoId: string;
+  title: string;
+}
+
+const LazyYouTube = ({ videoId, title }: LazyYouTubeProps) => {
   const [isLoaded, setIsLoaded] = useState(false);
+
   const thumbnailUrl = `https://img.youtube.com/vi/${videoId}/hqdefault.jpg`;
 
   return (
