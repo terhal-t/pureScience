@@ -1,7 +1,7 @@
-import React, { useState } from 'react';
+import  { useState } from 'react';
 import { Play } from 'lucide-react';
 
-const LazyYouTube = ({ videoId, title }) => {
+const LazyYouTube = ({ videoId, title }: { videoId: string; title: string }) => {
   const [isLoaded, setIsLoaded] = useState(false);
 
   // جلب صورة الغلاف بجودة عالية من يوتيوب مباشرة
